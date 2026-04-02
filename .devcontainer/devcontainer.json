@@ -1,0 +1,16 @@
+{
+  "customizations": {
+    "codespaces": {
+      "repositories": {
+        "team-c0rv4x/*": {
+          "permissions": {
+            "contents": "read",
+            "metadata": "read",
+            "pull_requests": "read",
+            "issues": "read"
+          }
+        }
+      }
+    }
+  }
+}
